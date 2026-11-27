@@ -1,8 +1,14 @@
 # STE80 French
 
-> Créé par **toaaxi**. Astuces Claude Code et vibe coding en vidéo sur TikTok : **[@sam.aion](https://www.tiktok.com/@sam.aion)**.
+[![Contrôles](https://github.com/toaaxi/ste80-french/actions/workflows/controles.yml/badge.svg)](https://github.com/toaaxi/ste80-french/actions/workflows/controles.yml)
+[![Licence MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+[![TikTok @sam.aion](https://img.shields.io/badge/TikTok-%40sam.aion-black.svg)](https://www.tiktok.com/@sam.aion)
 
-Des règles pour que Claude Code écrive en français simple. Elles sont inspirées d'ASD-STE100 à 80 %. ASD-STE100 (ASD Simplified Technical English) est une norme d'anglais technique simplifié.
+> Créé par **Sam AION**. Astuces Claude Code et vibe coding en vidéo sur TikTok : **[@sam.aion](https://www.tiktok.com/@sam.aion)**.
+
+**Règles de français simple pour Claude Code** : un style de sortie (output style) et un bloc pour `CLAUDE.md`. Langage clair, phrases courtes, rédaction technique en français. Option TDAH incluse.
+
+Des règles pour que Claude Code écrive en français simple. Elles s'inspirent d'ASD-STE100 à 80 %. ASD-STE100 (ASD Simplified Technical English) est une norme d'anglais technique simplifié.
 
 ASD-STE100 est une langue contrôlée. Elle sert aux manuels de maintenance des avions. « 80 % » veut dire : on garde l'esprit de la norme, pas tout son détail. Ce dépôt n'est **pas conforme** à ASD-STE100. Il ne contient aucun extrait de son dictionnaire, qui est protégé.
 
@@ -12,15 +18,16 @@ ASD-STE100 est une langue contrôlée. Elle sert aux manuels de maintenance des 
 
 La recommandation reste une recommandation, et le risque reste un risque : seule la forme change.
 
-Les règles tiennent en 14 points : phrases courtes, une idée par phrase, voix active, temps simples, aucun mot creux. Aucun fait, nombre ni nuance n'est perdu.
+Les règles tiennent en 14 points : phrases courtes, une idée par phrase, voix active, temps simples, aucun mot creux. Elles gardent chaque fait, chaque nombre et chaque nuance.
 
 ## Deux variantes
+
 | Fichier | Pour qui | Contenu |
 |---|---|---|
 | `ste80.md` | tout le monde | la langue seule (14 règles) |
 | `ste80_adhd.md` | lecteur qui décroche sur la prose (TDAH) | la langue + une mise en page : action d'abord, bloc Langage, lecture en Z, 4 pastilles d'état, une seule prochaine étape |
 
-Le fichier `ste80.md` suffit seul. Le fichier `ste80_adhd.md` est une option en plus, un bonus pour les lecteurs TDAH (trouble du déficit de l'attention avec ou sans hyperactivité). Choisir **une** variante : `ste80_adhd.md` contient déjà `ste80.md`.
+Le fichier `ste80.md` suffit seul. Le fichier `ste80_adhd.md` est une option en plus. Il aide les lecteurs TDAH (trouble du déficit de l'attention avec ou sans hyperactivité). Choisir **une** variante : `ste80_adhd.md` contient déjà `ste80.md`.
 
 ## Installation dans Claude Code
 
@@ -48,7 +55,7 @@ L'option B laisse libre le choix du style de sortie. Elle convient pour garder S
 - Les règles guident le modèle. Aucun outil ne les contrôle mot à mot.
 
 ## Crédits
-Règles réécrites en français avec mes propres mots. Idées reprises de trois dépôts sous licence MIT :
+Sam AION a réécrit ces règles en français, avec ses propres mots. Idées reprises de trois dépôts sous licence MIT :
 - [Dodaios/ste80-humanizer](https://github.com/Dodaios/ste80-humanizer) : la structure « 80 % » et la règle « ne pas redire ».
 - [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) : les règles de réponse (ne jamais raccourcir un avertissement).
 - [danyuchn/asd-ste100-skill](https://github.com/danyuchn/asd-ste100-skill) : la fidélité (garder la nuance, clair avant court).
@@ -56,7 +63,9 @@ Règles réécrites en français avec mes propres mots. Idées reprises de trois
 ASD-STE100 est une norme et une marque d'ASD (AeroSpace and Defence Industries Association of Europe). Ce projet n'a aucun lien avec ASD.
 
 ## Licence
-MIT, voir `LICENSE`.
+MIT, voir `LICENSE`. La licence demande de garder la ligne de copyright (« Sam AION ») dans toute copie ou reprise de ces fichiers.
 
 ## Auteur
-toaaxi, sous licence MIT (fichier `LICENSE`). Vidéos sur TikTok : [@sam.aion](https://www.tiktok.com/@sam.aion).
+**Sam AION**. Vidéos sur TikTok : [@sam.aion](https://www.tiktok.com/@sam.aion).
+
+Ces règles te servent ? Cite **@sam.aion** quand tu les partages, dans un post, une vidéo ou un dépôt. C'est le meilleur merci, et ça aide d'autres personnes à les trouver.

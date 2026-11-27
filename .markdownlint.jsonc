@@ -1,0 +1,13 @@
+// Règles de format du Markdown (markdownlint). On garde le défaut, sauf les règles de pure présentation
+// qui n'aident pas un texte de règles court.
+{
+  "default": true,
+  "MD013": false, // longueur de ligne
+  "MD022": false, // ligne vide autour des titres
+  "MD032": false, // ligne vide autour des listes
+  "MD033": false, // HTML dans le texte
+  "MD036": false, // gras utilisé comme titre
+  "MD041": false, // premier titre en tête (en-tête YAML des styles)
+  "MD060": false, // style des tableaux
+  "MD029": false  // numéros de liste qui continuent d une section à l autre (règles 6 à 14)
+}

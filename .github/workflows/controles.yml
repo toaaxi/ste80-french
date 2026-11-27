@@ -1,0 +1,34 @@
+# Contrôles automatiques du dépôt : format du Markdown et liens valides.
+# Lancés à chaque modification, chaque lundi matin et à la demande. Aucun secret, lecture seule.
+name: Contrôles
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  markdown:
+    name: Format du Markdown
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: DavidAnson/markdownlint-cli2-action@v19
+        with:
+          globs: "**/*.md"
+
+  liens:
+    name: Liens valides
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: --no-progress --max-retries 3 --exclude "tiktok\.com" --exclude "img\.shields\.io" "./**/*.md"
+          fail: true
