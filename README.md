@@ -1,6 +1,6 @@
 # STE80 French
 
-> Créé par **toaaxi**. Astuces Claude Code et vibe coding en vidéo sur TikTok : **[@samchk61](https://www.tiktok.com/@samchk61)**.
+> Créé par **toaaxi**. Astuces Claude Code et vibe coding en vidéo sur TikTok : **[@sam.aion](https://www.tiktok.com/@sam.aion)**.
 
 Des règles pour que Claude Code écrive en français simple. Elles sont inspirées d'ASD-STE100 à 80 %. ASD-STE100 (ASD Simplified Technical English) est une norme d'anglais technique simplifié.
 
@@ -59,4 +59,4 @@ ASD-STE100 est une norme et une marque d'ASD (AeroSpace and Defence Industries A
 MIT, voir `LICENSE`.
 
 ## Auteur
-toaaxi, sous licence MIT (fichier `LICENSE`). Vidéos sur TikTok : [@samchk61](https://www.tiktok.com/@samchk61).
+toaaxi, sous licence MIT (fichier `LICENSE`). Vidéos sur TikTok : [@sam.aion](https://www.tiktok.com/@sam.aion).
